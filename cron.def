@@ -1,0 +1,22 @@
+###############################################################################
+## ISCTE-IUL: Trabalho prático de Sistemas Operativos 2022/2023
+##
+## Aluno: Nº: 98450   Nome: Bruno Pontes
+## Nome do Módulo: cron.def
+## Descrição/Explicação do Módulo:
+##
+##
+## Explicação de quais os comandos a usar para configurar o seu sistema Linux
+## usando este ficheiro:
+## Descrição realizada ao longo do script em comentário...
+##
+###############################################################################
+
+#!/bin/bash
+
+17 9 * * 4 cd /home/a98450/projeto-parte1; ./refill.sh 
+
+## O comando executa o script todas as quintas feiras pelas 9:17 automaticamente.
+## O "17" indica os minutos, o "9" representa as horas, o primeiro "*" indica que pode ser 
+## executado em qualquer dia do mês, o segundo "*" indica que pode ser executado qualquer mês
+## e o "4" representa o dia da semana, neste caso, quinta-feira.
